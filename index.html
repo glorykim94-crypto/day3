@@ -1,275 +1,83 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>공무원 인사교류 활성화 및 채용제도 개선</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: 'Noto Sans KR', 'Malgun Gothic', sans-serif;
-            background-color: #f5f7fa;
-            color: #333;
-            line-height: 1.7;
-            padding: 20px;
-        }
-        .container {
-            max-width: 900px;
-            margin: 0 auto;
-            background-color: #fff;
-            border-radius: 12px;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
-            overflow: hidden;
-        }
-        .header {
-            background: linear-gradient(135deg, #1a5fb4 0%, #3584e4 100%);
-            color: white;
-            padding: 40px 30px;
-            text-align: center;
-        }
-        .header-badge {
-            display: inline-block;
-            background: rgba(255,255,255,0.2);
-            padding: 6px 18px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            margin-bottom: 16px;
-            letter-spacing: 1px;
-        }
-        .header h1 {
-            font-size: 1.8rem;
-            font-weight: 700;
-            line-height: 1.4;
-        }
-        .meta-info {
-            display: flex;
-            justify-content: center;
-            gap: 24px;
-            margin-top: 16px;
-            font-size: 0.9rem;
-            opacity: 0.9;
-        }
-        .content {
-            padding: 40px 30px;
-        }
-        .intro {
-            background: #f0f4f8;
-            border-left: 4px solid #3584e4;
-            padding: 20px 24px;
-            margin-bottom: 36px;
-            border-radius: 0 8px 8px 0;
-            font-size: 1rem;
-            color: #444;
-        }
-        .section {
-            margin-bottom: 36px;
-        }
-        .section-title {
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: #1a5fb4;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid #e0e7ef;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-        .section-icon {
-            font-size: 1.5rem;
-        }
-        .highlight-list {
-            list-style: none;
-            padding: 0;
-        }
-        .highlight-list li {
-            background: #fff;
-            border: 1px solid #e2e8f0;
-            border-radius: 10px;
-            padding: 18px 22px;
-            margin-bottom: 14px;
-            transition: all 0.2s ease;
-        }
-        .highlight-list li:hover {
-            border-color: #3584e4;
-            box-shadow: 0 2px 12px rgba(53,132,228,0.1);
-        }
-        .highlight-list li strong {
-            color: #1a5fb4;
-            font-size: 1.05rem;
-            display: block;
-            margin-bottom: 6px;
-        }
-        .highlight-list li span {
-            color: #555;
-            font-size: 0.95rem;
-        }
-        .schedule-box {
-            background: #fef9e7;
-            border: 1px solid #f0d78c;
-            border-radius: 10px;
-            padding: 24px;
-            margin: 30px 0;
-        }
-        .schedule-box h3 {
-            color: #b8860b;
-            font-size: 1.15rem;
-            margin-bottom: 14px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .schedule-box ul {
-            list-style: none;
-            padding: 0;
-        }
-        .schedule-box li {
-            padding: 8px 0;
-            border-bottom: 1px dashed #f0d78c;
-            color: #666;
-        }
-        .schedule-box li:last-child {
-            border-bottom: none;
-        }
-        .schedule-box li strong {
-            color: #8b6914;
-            display: inline-block;
-            width: 100px;
-        }
-        blockquote {
-            background: linear-gradient(135deg, #1a5fb4 0%, #2c7ad4 100%);
-            color: white;
-            padding: 30px 32px;
-            border-radius: 12px;
-            margin: 36px 0 20px 0;
-            position: relative;
-            font-size: 1.05rem;
-            line-height: 1.8;
-        }
-        blockquote::before {
-            content: '"';
-            font-size: 4rem;
-            position: absolute;
-            top: -10px;
-            left: 20px;
-            opacity: 0.3;
-            font-family: Georgia, serif;
-        }
-        blockquote .quote-author {
-            margin-top: 16px;
-            font-size: 0.9rem;
-            opacity: 0.85;
-            text-align: right;
-        }
-        .footer {
-            background: #f0f4f8;
-            padding: 20px 30px;
-            text-align: center;
-            font-size: 0.85rem;
-            color: #777;
-            border-top: 1px solid #e2e8f0;
-        }
-        .footer .contact {
-            margin-top: 8px;
-            color: #555;
-        }
-        @media (max-width: 600px) {
-            .header h1 { font-size: 1.3rem; }
-            .content { padding: 24px 18px; }
-            .meta-info { flex-direction: column; gap: 6px; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>서울시 자전거 대여소 현황</title>
+<style>
+body{margin:0;font-family:"Malgun Gothic",sans-serif;background:#f4f7fb;color:#172033}
+header{background:#1769aa;color:#fff;padding:36px 20px}
+.wrap{max-width:1200px;margin:auto}
+h1{margin:0 0 8px} header p{margin:0;color:#dcecf8}
+.controls{display:grid;grid-template-columns:1fr 220px auto;gap:10px;background:#fff;padding:15px;border-radius:14px;margin:-18px 20px 24px;box-shadow:0 8px 24px #00000014}
+input,select,button{font:inherit;padding:11px;border:1px solid #ccd6e3;border-radius:9px}
+button{font-weight:700;cursor:pointer}
+main{max-width:1200px;margin:auto;padding:0 20px 40px}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.summary div{background:#fff;border:1px solid #dfe6ef;border-radius:13px;padding:16px}
+.summary span{display:block;color:#667085;font-size:13px;margin-bottom:6px}
+.summary strong{font-size:24px;color:#0e4f83}
+section.group{margin:30px 0}
+h2{border-bottom:3px solid #1769aa;padding-bottom:9px;display:flex;justify-content:space-between}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:15px}
+.card{background:#fff;border:1px solid #dfe6ef;border-radius:15px;padding:17px;box-shadow:0 6px 18px #0000000d}
+.card-head{display:flex;justify-content:space-between;gap:10px}
+.card h3{margin:0;font-size:18px}
+.badge{background:#eaf3fb;color:#0e4f83;border-radius:999px;padding:5px 9px;font-size:12px;font-weight:700;height:max-content}
+.details{color:#667085;font-size:14px;line-height:1.8;margin:12px 0}
+.details b{color:#172033}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.metric{background:#f7f9fc;border:1px solid #e7ecf3;border-radius:9px;padding:9px;text-align:center}
+.metric span{font-size:11px;color:#667085;display:block}
+.metric strong{font-size:15px;color:#0e4f83}
+.map{display:block;text-align:center;background:#1769aa;color:white;text-decoration:none;padding:10px;border-radius:9px;font-weight:700;margin-top:13px}
+.count{font-size:13px;color:#667085;font-weight:400}
+#none{display:none;background:#fff;padding:28px;text-align:center;border-radius:12px}
+@media(max-width:700px){.controls{grid-template-columns:1fr}.summary{grid-template-columns:repeat(2,1fr)}.metrics{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-    <div class="container">
-        <header class="header">
-            <div class="header-badge">입법예고 보도자료</div>
-            <h1>공무원 인사교류 활성화 및 채용제도 개선 입법예고</h1>
-            <div class="meta-info">
-                <span>📅 발표일: 2026년 5월 11일</span>
-                <span>🏛️ 행정안전부</span>
-                <span>📋 코드: 260511</span>
-            </div>
-        </header>
-
-        <div class="content">
-            <div class="intro">
-                행정안전부는 중앙부처·지방정부·민간기업 간 벽을 허무는 <strong>'프로젝트 기반 인사교류'</strong> 활성화를 위해 교류 참여자에게 파격적인 인사 혜택을 제공하는 내용의 「지방공무원 임용령」·「지방공무원 평정규칙」 개정안을 입법예고합니다.
-            </div>
-
-            <!-- 섹션 1: 인사 인센티브 -->
-            <section class="section">
-                <h2 class="section-title">
-                    <span class="section-icon">🎯</span>
-                    인사 인센티브
-                </h2>
-                <ul class="highlight-list">
-                    <li>
-                        <strong>승진 소요 연수 단축</strong>
-                        <span>핵심 인사교류 직위 또는 민간기업 전담공무원으로 근무할 경우, 해당 직위 교류 기간의 절반을 최대 1년 범위 내에서 승진 소요 연수에서 감면합니다.</span>
-                    </li>
-                    <li>
-                        <strong>특별승진 기회 부여</strong>
-                        <span>해당 직위에서 1년 이상 근무하며 우수한 성과를 낸 공무원에게는 특별승진의 기회를 부여합니다.</span>
-                    </li>
-                    <li>
-                        <strong>대우공무원 혜택 확대</strong>
-                        <span>기존에 인사교류자에게만 적용되던 '대우공무원 산정 시 교류 기간 경력 100% 단축' 혜택을 민간기업 전담공무원에게도 동일하게 확대 적용합니다.</span>
-                    </li>
-                    <li>
-                        <strong>평가·성과급 보장</strong>
-                        <span>인사교류자는 일반 공무원과 평정 단위를 분리해 근무성적평정에서 최소 '우' 등급, 성과급에서 최소 'A' 등급을 의무 보장받습니다. 최상위 등급 우수 성과자에게는 특별성과가산금도 지급할 수 있는 근거를 마련합니다.</span>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- 섹션 2: 채용제도 개선 -->
-            <section class="section">
-                <h2 class="section-title">
-                    <span class="section-icon">📋</span>
-                    채용제도 개선
-                </h2>
-                <ul class="highlight-list">
-                    <li>
-                        <strong>8급 한국사 과목 대체</strong>
-                        <span>수험생의 부담을 덜고 채용시험 간 호환성을 높이기 위해 2027년부터 8급 공채 한국사 과목을 9급과 동일하게 '한국사능력검정시험(3급 이상)'으로 대체합니다.</span>
-                    </li>
-                    <li>
-                        <strong>경력 단축 및 직급 확대</strong>
-                        <span>최신 경력 반영이 중요한 특정 분야 경채시험의 경우 필요 경력을 1년 범위 내에서 단축할 수 있는 근거를 마련하고, 현행 8급 이하로 운영하던 우수 인재 추천채용제 대상 직급을 7급까지 확대합니다.</span>
-                    </li>
-                    <li>
-                        <strong>취약 청년 공직 진출 지원</strong>
-                        <span>9급 공채 저소득층 구분모집 대상에 '자립준비청년'과 '보호기간 연장청년'을 신규 추가합니다. 또한 기초생활수급자·한부모가족 지원 대상자에게 요구되던 2년 이상의 자격 유지 기간을 1년으로 완화합니다.</span>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- 시행 일정 -->
-            <div class="schedule-box">
-                <h3>📌 시행 일정</h3>
-                <ul>
-                    <li><strong>입법예고</strong> 2026년 5월 11일(월) ~ 6월 10일(화)</li>
-                    <li><strong>의견 제출</strong> 행정안전부 누리집 또는 대한민국 전자관보</li>
-                    <li><strong>공포·시행</strong> 2026년 하반기 중 (규제심사·법제처 심사 후)</li>
-                </ul>
-            </div>
-
-            <!-- 장관 인용구 -->
-            <blockquote>
-                이번 조치는 프로젝트 기반 인사교류를 통해 대규모 국책사업 등에 참여하는 공무원에게 파격적인 인센티브를 부여해 보다 성공적인 사업 추진을 돕기 위한 것입니다. 앞으로도 공직사회의 개방성을 확대하고 활력을 제고할 수 있도록 지방인사제도를 적극적으로 개선해 나가겠습니다.
-                <div class="quote-author">— 윤호중 행정안전부 장관</div>
-            </blockquote>
-        </div>
-
-        <footer class="footer">
-            <div>행정안전부 지방인사제도과</div>
-            <div class="contact">담당자: 김정민 (044-205-3347)</div>
-        </footer>
-    </div>
-</body>
-</html>
+<header><div class="wrap"><h1>서울시 자전거 대여소 현황</h1><p>대여소 기본정보와 대여 이력 집계 데이터를 연결한 대시보드</p></div></header>
+<div class="wrap"><div class="controls">
+<input id="q" placeholder="대여소명 또는 자치구 검색">
+<select id="district"><option value="">전체 자치구</option></select>
+<button id="reset">초기화</button>
+</div></div>
+<main>
+<div class="summary">
+<div><span>표시 대여소</span><strong id="s1"></strong></div>
+<div><span>자치구 수</span><strong id="s2"></strong></div>
+<div><span>총 대여건수</span><strong id="s3"></strong></div>
+<div><span>평균 이용시간</span><strong id="s4"></strong></div>
+</div>
+<div id="app"></div><div id="none">조건에 맞는 대여소가 없습니다.</div>
+</main>
+<script>
+const data=[{"name": " 가양역 8번출구", "district": "강서구", "lat": 37.561035, "lon": 126.854813, "installed": "2017-11-28", "operation": "LCD", "rentals": 8843, "avgDistance": 1.95, "avgTime": 20.7}, {"name": " 마곡나루역 5번출구 뒤편", "district": "강서구", "lat": 37.565201, "lon": 126.827316, "installed": "2018-11-14", "operation": "LCD", "rentals": 13164, "avgDistance": 0.99, "avgTime": 9.3}, {"name": " 발산역 1번, 9번 인근 대여소", "district": "강서구", "lat": 37.558949, "lon": 126.837173, "installed": "2017-11-01", "operation": "LCD", "rentals": 10395, "avgDistance": 1.57, "avgTime": 16.0}, {"name": "마곡나루역 2번 출구", "district": "강서구", "lat": 37.566925, "lon": 126.827438, "installed": "2020-05-27", "operation": "QR", "rentals": 15594, "avgDistance": 1.52, "avgTime": 15.0}, {"name": "마곡나루역 3번 출구", "district": "강서구", "lat": 37.565804, "lon": 126.828079, "installed": "2020-03-12", "operation": "QR", "rentals": 9626, "avgDistance": 1.38, "avgTime": 12.5}, {"name": " 봉림교 교통섬", "district": "관악구", "lat": 37.484085, "lon": 126.926888, "installed": "2017-05-12", "operation": "LCD", "rentals": 9338, "avgDistance": 4.31, "avgTime": 34.2}, {"name": " 신대방역 2번 출구", "district": "관악구", "lat": 37.487129, "lon": 126.913017, "installed": "2018-09-12", "operation": "LCD", "rentals": 9173, "avgDistance": 3.02, "avgTime": 28.7}, {"name": " 뚝섬유원지역 1번출구 앞", "district": "광진구", "lat": 37.53186, "lon": 127.067192, "installed": "2015-10-07", "operation": "QR", "rentals": 11386, "avgDistance": 5.1, "avgTime": 47.3}, {"name": " 구로디지털단지역 앞", "district": "구로구", "lat": 37.48494, "lon": 126.901321, "installed": "2017-05-11", "operation": "LCD", "rentals": 8850, "avgDistance": 3.22, "avgTime": 25.8}, {"name": " 한강공원 망원나들목", "district": "마포구", "lat": 37.555576, "lon": 126.896889, "installed": "2021-09-14", "operation": "QR", "rentals": 10205, "avgDistance": 6.48, "avgTime": 54.9}, {"name": " 롯데월드타워(잠실역2번출구 쪽)", "district": "송파구", "lat": 37.513126, "lon": 127.10096, "installed": "2017-06-27", "operation": "LCD", "rentals": 11651, "avgDistance": 2.35, "avgTime": 23.4}, {"name": "목동역5번출구 교통정보센터 앞", "district": "양천구", "lat": 37.525715, "lon": 126.864868, "installed": "2020-03-13", "operation": "QR", "rentals": 9493, "avgDistance": 1.84, "avgTime": 20.2}, {"name": " 여의나루역 1번출구 앞", "district": "영등포구", "lat": 37.527157, "lon": 126.9319, "installed": "2015-09-17", "operation": "LCD", "rentals": 12455, "avgDistance": 6.06, "avgTime": 55.5}, {"name": " 영등포구청역 1번출구", "district": "영등포구", "lat": 37.524635, "lon": 126.896217, "installed": "2016-07-06", "operation": "LCD", "rentals": 8811, "avgDistance": 1.73, "avgTime": 23.5}];
+const app=document.getElementById('app'),q=document.getElementById('q'),sel=document.getElementById('district');
+[...new Set(data.map(x=>x.district))].sort().forEach(x=>sel.insertAdjacentHTML('beforeend',`<option>${x}</option>`));
+const fmt=n=>Number(n).toLocaleString('ko-KR');
+function card(x){
+ const url=`https://www.google.com/maps?q=${x.lat},${x.lon}`;
+ return `<article class="card"><div class="card-head"><h3>${x.name}</h3><span class="badge">${x.operation}</span></div>
+ <div class="details"><div><b>자치구</b> · ${x.district}</div><div><b>위도/경도</b> · ${x.lat} / ${x.lon}</div><div><b>설치시기</b> · ${x.installed||'-'}</div></div>
+ <div class="metrics"><div class="metric"><span>총 대여건수</span><strong>${fmt(x.rentals)}건</strong></div><div class="metric"><span>평균 이용거리</span><strong>${x.avgDistance.toFixed(2)}km</strong></div><div class="metric"><span>평균 이용시간</span><strong>${x.avgTime.toFixed(1)}분</strong></div></div>
+ <a class="map" href="${url}" target="_blank" rel="noopener noreferrer">지도로 보기</a></article>`;
+}
+function render(){
+ const k=q.value.trim().toLowerCase(), d=sel.value;
+ const f=data.filter(x=>(!k||x.name.toLowerCase().includes(k)||x.district.toLowerCase().includes(k))&&(!d||x.district===d));
+ document.getElementById('s1').textContent=f.length+'개';
+ document.getElementById('s2').textContent=new Set(f.map(x=>x.district)).size+'개';
+ const rentals=f.reduce((a,x)=>a+x.rentals,0);
+ document.getElementById('s3').textContent=fmt(rentals)+'건';
+ document.getElementById('s4').textContent=(rentals?f.reduce((a,x)=>a+x.avgTime*x.rentals,0)/rentals:0).toFixed(1)+'분';
+ const g={}; f.forEach(x=>(g[x.district]??=[]).push(x));
+ app.innerHTML=Object.keys(g).sort().map(d=>`<section class="group"><h2>${d}<span class="count">${g[d].length}개 대여소</span></h2><div class="grid">${g[d].map(card).join('')}</div></section>`).join('');
+ document.getElementById('none').style.display=f.length?'none':'block';
+}
+q.addEventListener('input',render);sel.addEventListener('change',render);
+document.getElementById('reset').addEventListener('click',()=>{q.value='';sel.value='';render()});
+render();
+</script>
+</body></html>
